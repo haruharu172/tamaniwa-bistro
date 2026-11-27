@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>炭焼きビストロ たまには。｜周南市銀座の炭焼き＆ビストロ</title>
+  <meta property="og:title" content="炭焼きビストロ たまには。｜周南市銀座の炭焼き＆ビストロ" />
+  <meta property="og:description" content="周南市銀座で楽しむ炭焼き料理とビストロの一皿。仕事帰りや気心知れた仲間との食事に、心地よい時間をお過ごしください。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-base: #faf7f2;
+      --bg-surface: #ffffff;
+      --bg-warm: #f2ece1;
+      --ink-main: #25201c;
+      --ink-muted: #696057;
+      --accent-charcoal: #6e3527;
+      --accent-gold: #a67c46;
+      --border: rgba(37, 32, 28, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: "Noto Sans JP", sans-serif;
+      background-color: var(--bg-base);
+      color: var(--ink-main);
+      line-height: 1.8;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .en {
+      font-family: "Cormorant Garamond", serif;
+      letter-spacing: 0.18em;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .demo-banner {
+      background: #2c221e;
+      color: #f4ece8;
+      font-size: 10.5px;
+      text-align: center;
+      padding: 6px 12px;
+      letter-spacing: 0.03em;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      gap: 8px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--ink-main);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-main {
+      font-family: "Noto Serif JP", serif;
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-sub {
+      font-size: 8.5px;
+      color: var(--accent-gold);
+      letter-spacing: 0.12em;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 12.5px;
+      letter-spacing: 0.08em;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--ink-main);
+    }
+
+    .nav-cta {
+      background: var(--accent-charcoal);
+      color: #fff;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 7px 11px;
+      border-radius: 4px;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .hero {
+      padding: 40px 0 70px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.06fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-label {
+      display: inline-block;
+      font-size: 11px;
+      color: var(--accent-charcoal);
+      letter-spacing: 0.18em;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(22px, 3.8vw, 36px);
+      font-weight: 500;
+      line-height: 1.52;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 4px;
+      font-size: 12.5px;
+      font-weight: 500;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent-charcoal);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(110, 53, 39, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: #874333;
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(37, 32, 28, 0.26);
+      color: var(--ink-main);
+      background: var(--bg-surface);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-charcoal);
+      background: var(--bg-warm);
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-img {
+      width: 100%;
+      height: 410px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 18px 40px rgba(37, 32, 28, 0.14);
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: -14px;
+      left: 16px;
+      right: 16px;
+      max-width: 340px;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      border-radius: 6px;
+      box-shadow: 0 8px 20px rgba(37, 32, 28, 0.08);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .hero-badge strong {
+      display: block;
+      color: var(--ink-main);
+      font-size: 12.5px;
+    }
+
+    section {
+      padding: 66px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .section-head .en {
+      display: block;
+      font-size: 12.5px;
+      color: var(--accent-charcoal);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .section-head h2 {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(19px, 3.2vw, 26px);
+      font-weight: 500;
+      letter-spacing: 0.06em;
+    }
+
+    .concept-band {
+      background: var(--bg-warm);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px 20px;
+      box-shadow: 0 4px 16px rgba(37, 32, 28, 0.04);
+    }
+
+    .card-num {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 13.5px;
+      color: var(--accent-gold);
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      margin-bottom: 6px;
+    }
+
+    .card h3 {
+      font-family: "Noto Serif JP", serif;
+      font-size: 15.5px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: 0.04em;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .menu-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 20px rgba(37, 32, 28, 0.04);
+    }
+
+    .menu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .menu-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .menu-title {
+      font-family: "Noto Serif JP", serif;
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    .menu-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .menu-price {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 17px;
+      font-weight: 600;
+      white-space: nowrap;
+      color: var(--accent-charcoal);
+      flex-shrink: 0;
+    }
+
+    .menu-footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-note {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .access-section {
+      background: var(--bg-warm);
+      border-top: 1px solid var(--border);
+    }
+
+    .access-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .info-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px 20px;
+      box-shadow: 0 4px 16px rgba(37, 32, 28, 0.04);
+    }
+
+    .info-card h3 {
+      font-family: "Noto Serif JP", serif;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: 0.06em;
+    }
+
+    dl {
+      font-size: 13px;
+    }
+
+    dt {
+      font-weight: 600;
+      color: var(--accent-gold);
+      margin-top: 10px;
+      font-size: 12px;
+    }
+
+    dt:first-child {
+      margin-top: 0;
+    }
+
+    dd {
+      color: var(--ink-main);
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 220px;
+      border: 0;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+
+    .btn-sm {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      font-size: 12.5px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #25201c;
+      color: rgba(255, 255, 255, 0.82);
+      padding: 34px 0;
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-brand {
+      font-family: "Noto Serif JP", serif;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #fff;
+    }
+
+    footer a {
+      color: #e0b984;
+      text-decoration: none;
+    }
+
+    @media (max-width: 780px) {
+      .hero-grid,
+      .access-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 32px 0 60px;
+      }
+      .hero-img {
+        height: 260px;
+      }
+      nav {
+        display: none;
+      }
+      .brand-sub {
+        display: none;
+      }
+      section {
+        padding: 54px 0;
+      }
+      .menu-wrap {
+        padding: 20px 16px;
+      }
+      .menu-row {
+        flex-direction: column;
+        gap: 4px;
+        padding: 12px 0;
+      }
+      .menu-price {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">
+    ※Webサイト制作のご提案用に作成したサンプルページです（写真・メニュー価格は仮サンプルです）。
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-main">炭焼きビストロ たまには。</span>
+        <span class="brand-sub">SHUNAN GINZA</span>
+      </a>
+      <div class="nav-right">
+        <nav>
+          <a href="#concept">CONCEPT</a>
+          <a href="#menu">MENU</a>
+          <a href="#access">ACCESS</a>
+        </nav>
+        <a href="#access" class="nav-cta">店舗情報</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-label en">SHUNAN GINZA CHARCOAL BISTRO</span>
+        <h1>香ばしい炭焼きと一皿を、<br>周南・銀座で気軽に味わう。</h1>
+        <p>
+          周南市銀座の街角で、炭火の香りを活かした料理とビストロメニューをご用意しています。お仕事帰りの一杯から気心知れたお食事まで、肩肘張らずにお過ごしください。
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">メニュー目安を見る</a>
+          <a href="#access" class="btn btn-outline">アクセス・営業時間</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img
+          class="hero-img"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80"
+          alt="炭焼きビストロ たまには。 料理イメージ"
+        />
+        <div class="hero-badge">
+          <strong>周南市銀座1丁目・夜営業のビストロ</strong>
+          <span>炭焼き料理・前菜・お酒に合う一皿</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="concept" class="concept-band">
+    <div class="container">
+      <div class="section-head">
+        <span class="en">CONCEPT</span>
+        <h2>たまには。のこだわり</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">01 / CHARCOAL GRILL</div>
+          <h3>火加減と香りにこだわる炭焼き</h3>
+          <p>
+            素材に合わせて火入れを見極め、香ばしさとジューシーさを引き出した料理をご提供いたします。
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-num">02 / BISTRO STYLE</div>
+          <h3>お酒が進むビストロの一皿</h3>
+          <p>
+            前菜からしっかり楽しめるメインまで、その日の気分や人数に合わせて選べるラインナップです。
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-num">03 / GINZA NIGHT</div>
+          <h3>ふらっと立ち寄りやすい空間</h3>
+          <p>
+            周南・銀座エリアで日常の延長として使いやすい、温かみのある雰囲気を大切にしています。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="container">
+      <div class="section-head">
+        <span class="en">MENU</span>
+        <h2>メニュー目安（サンプル）</h2>
+      </div>
+      <div class="menu-wrap">
+        <div class="menu-row">
+          <div>
+            <div class="menu-title">炭焼きお肉・旬食材のグリル</div>
+            <div class="menu-sub">香ばしく焼き上げた食べ応えのあるメイン料理</div>
+          </div>
+          <div class="menu-price">¥1,600〜（仮）</div>
+        </div>
+        <div class="menu-row">
+          <div>
+            <div class="menu-title">季節の前菜・おつまみ盛り合わせ</div>
+            <div class="menu-sub">まずは一杯と一緒に楽しめるビストロ小皿料理</div>
+          </div>
+          <div class="menu-price">¥980〜（仮）</div>
+        </div>
+        <div class="menu-row">
+          <div>
+            <div class="menu-title">本日のおすすめビストロ料理</div>
+            <div class="menu-sub">仕入れに合わせてご用意する季節の一皿</div>
+          </div>
+          <div class="menu-price">¥1,200〜（仮）</div>
+        </div>
+        <div class="menu-row">
+          <div>
+            <div class="menu-title">ワイン・ハイボール・各種ドリンク</div>
+            <div class="menu-sub">料理に合わせて選べるお酒とソフトドリンク</div>
+          </div>
+          <div class="menu-price">¥650〜（仮）</div>
+        </div>
+
+        <div class="menu-footer">
+          <span class="menu-note">※正式なメニュー内容・価格・営業時間は実際の店舗情報に合わせて差し替え可能です。</span>
+          <a href="#access" class="btn btn-primary btn-sm">店舗情報を見る</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="access" class="access-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="en">SHOP INFO &amp; ACCESS</span>
+        <h2>店舗情報・アクセス</h2>
+      </div>
+      <div class="access-grid">
+        <div class="info-card">
+          <h3>店舗概要</h3>
+          <dl>
+            <dt>店名</dt>
+            <dd>炭焼きビストロ たまには。</dd>
+            <dt>住所</dt>
+            <dd>山口県周南市銀座1丁目14</dd>
+            <dt>営業時間</dt>
+            <dd>月〜木 17:30〜22:00 / 金・土 17:30〜23:00（日曜定休）</dd>
+          </dl>
+        </div>
+
+        <div class="info-card">
+          <h3>アクセスマップ</h3>
+          <iframe
+            class="map-frame"
+            src="https://maps.google.com/maps?q=山口県周南市銀座1丁目14+炭焼きビストロ+たまには&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="炭焼きビストロ たまには。 アクセスマップ">
+          </iframe>
+          <div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=山口県周南市銀座1丁目14+炭焼きビストロ+たまには"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary btn-sm"
+            >Googleマップで経路を見る</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">炭焼きビストロ たまには。</div>
+        <div>山口県周南市銀座1丁目14</div>
+      </div>
+      <div><a href="#">PAGE TOP ↑</a></div>
+    </div>
+  </footer>
+</body>
+</html>
